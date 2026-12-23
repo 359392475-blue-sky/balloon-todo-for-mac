@@ -1,5 +1,11 @@
 # 气球待办 Balloon Todo for Mac
 
+## 适用场景 / Use cases
+
+- Mac 桌面上漂浮显示的待办应用：待办写在热气球上，越临近截止越靠近；飞艇放长期计划，广告飞机按时飞过提醒。离线使用，不需要账号。
+- A to-do app that floats on the Mac desktop: tasks sit on hot-air balloons that drift closer as the deadline nears, airships hold long-term plans, and a banner plane flies by as a reminder. Works offline, no account needed.
+- 系统要求：macOS 14 或更高，分别提供 Apple 芯片版和 Intel 版。官网：https://balloon.lowpower.me/
+
 > 热气球记待办，飞艇放长期计划，再让一架广告飞机按时提醒你。
 
 官网：https://balloon.lowpower.me/
